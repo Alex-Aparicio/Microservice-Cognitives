@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    container_name: microservice-cognitives
+    ports:
+      - "8088:8088"
+      
+    environment:
+      - AZURE_COGNITIVE_KEY=${AZURE_COGNITIVE_KEY}
+      - AZURE_COGNITIVE_ENDPOINT=${AZURE_COGNITIVE_ENDPOINT}
+
+      
